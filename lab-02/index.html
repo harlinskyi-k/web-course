@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Лабораторна робота № 2: дослідження клієнт-серверної взаємодії засобами інструментів розробника">
+  <title>ЛР № 2 — Клієнт-серверна взаємодія</title>
+</head>
+<body>
+  <h1>Дослідження клієнт-серверної взаємодії</h1>
+  <p>
+    Лабораторна робота № 2. Об'єкт дослідження — сайт університету
+    <a href="https://www.megu.edu.ua/uk">www.megu.edu.ua</a>.
+  </p>
+
+  <h2>DNS</h2>
+  <ul>
+    <li>A: 65.108.97.181 (TTL 900 с)</li>
+    <li>AAAA: запис відсутній</li>
+    <li>MX: mx15.ukraine.com.ua, mx20.ukraine.com.ua</li>
+    <li>NS: ns110.inhostedns.com, ns210.inhostedns.net, ns310.inhostedns.org</li>
+  </ul>
+
+  <h2>HTTP</h2>
+  <ul>
+    <li>83 запити, завантаження за 3,39 с</li>
+    <li>Головний документ: GET, 200 OK, HTTP/1.1, gzip</li>
+    <li>Перенаправлення: megu.edu.ua → www.megu.edu.ua → /uk (301)</li>
+    <li>Кешування скорочує трафік повторного відвідування приблизно на 85 %</li>
+  </ul>
+
+  <h2>TLS</h2>
+  <p>Сертифікат Let's Encrypt (RSA 2048, SHA-256), TLS 1.2, HSTS увімкнено.</p>
+
+  <h2>Lighthouse</h2>
+  <ul>
+    <li>Mobile: Performance 23, Accessibility 93, Best Practices 71, SEO 92</li>
+    <li>Desktop: Performance 57, Accessibility 93, Best Practices 74, SEO 92</li>
+  </ul>
+
+  <p><a href="../">До переліку лабораторних робіт</a></p>
+</body>
+</html>
