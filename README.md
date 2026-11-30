@@ -13,6 +13,7 @@
 |---|------|---------|------|
 | 1 | Середовище розроблення, публікація документа | [lab-01](lab-01/) | [відкрити](https://harlinskyi-k.github.io/web-course/lab-01/) |
 | 2 | Дослідження клієнт-серверної взаємодії | [lab-02](lab-02/) | [відкрити](https://harlinskyi-k.github.io/web-course/lab-02/) |
+| 3 | Розмітка структури гіпертекстового документа | [lab-03](lab-03/) | [відкрити](https://harlinskyi-k.github.io/web-course/lab-03/) |
 
 ## Структура репозиторію
 
@@ -28,7 +29,11 @@ web-course/
 │   ├── index.html
 │   ├── about.html
 │   └── README.md
-└── lab-02/         лабораторна робота № 2
+├── lab-02/         лабораторна робота № 2
+│   ├── index.html
+│   └── README.md
+└── lab-03/         лабораторна робота № 3
     ├── index.html
+    ├── parser-test.html
     └── README.md
 ```
