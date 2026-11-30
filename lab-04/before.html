@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Маршрути Рівненщини</title>
+  <style>
+    body { margin: 0; font-family: Arial, sans-serif; color: #222; line-height: 1.5; }
+    .top { display: flex; justify-content: space-between; align-items: center; padding: 1rem 2rem; background: #2f5d50; color: #fff; }
+    .logo { font-weight: bold; font-size: 1.3rem; cursor: pointer; }
+    .menu { display: flex; gap: 1.5rem; }
+    .menu-item { cursor: pointer; }
+    .menu-item.active { text-decoration: underline; }
+    .wrap { display: flex; gap: 2rem; max-width: 1100px; margin: 0 auto; padding: 2rem; }
+    .content { flex: 3; }
+    .side { flex: 1; background: #f1f5f3; padding: 1rem; }
+    .big-title { font-size: 2rem; font-weight: bold; margin-bottom: 1rem; }
+    .post { border-bottom: 1px solid #ddd; padding-bottom: 1.5rem; margin-bottom: 1.5rem; }
+    .post-title { font-size: 1.5rem; font-weight: bold; }
+    .sub-title { font-size: 1.1rem; font-weight: bold; margin-top: 1rem; }
+    .date { color: #666; font-size: 0.9rem; }
+    .pic img { max-width: 100%; }
+    .pic-text { font-size: 0.9rem; color: #555; }
+    .btn { display: inline-block; padding: 0.5rem 1rem; background: #2f5d50; color: #fff; cursor: pointer; border-radius: 4px; }
+    .icon-btn { display: inline-block; width: 2rem; height: 2rem; text-align: center; line-height: 2rem; background: #ddd; cursor: pointer; border-radius: 50%; }
+    .faq-q { font-weight: bold; cursor: pointer; margin-top: 0.75rem; }
+    .faq-a { display: none; }
+    .bottom { background: #222; color: #ccc; padding: 1.5rem 2rem; }
+    .bottom-menu span { margin-right: 1rem; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <div class="top">
+    <div class="logo" onclick="location='../'">Маршрути Рівненщини</div>
+    <div class="menu">
+      <div class="menu-item" onclick="location='../'">Головна</div>
+      <div class="menu-item active">Маршрути</div>
+      <div class="menu-item" onclick="location='../lab-01/about.html'">Про автора</div>
+    </div>
+    <div class="icon-btn" onclick="window.print()">&#128424;</div>
+  </div>
+
+  <div class="wrap">
+    <div class="content">
+      <div class="big-title">Маршрути вихідного дня</div>
+
+      <div class="post">
+        <div class="post-title">Дубенський замок і Тараканівський форт</div>
+        <div class="date">Опубліковано 12.10.2026</div>
+        <div class="pic">
+          <img src="img/route.svg" width="640" height="320">
+          <div class="pic-text">Схема маршруту Дубно — Тараканів</div>
+        </div>
+        <div>Маршрут довжиною близько 6 км поєднує дві найвідоміші фортифікаційні пам'ятки області.
+          Розпочинається він біля Дубенського замку XV століття, а завершується біля
+          Тараканівського форту — оборонної споруди кінця XIX століття.</div>
+        <div class="sub-title">Як дістатися</div>
+        <div>До Дубна курсують автобуси з Рівного щогодини, дорога триває близько години.</div>
+        <div class="sub-title">Що взяти з собою</div>
+        <div>Зручне взуття, воду та ліхтарик для огляду підземних галерей форту.</div>
+        <div class="btn" onclick="location='https://uk.wikipedia.org/wiki/Тараканівський_форт'">Детальніше</div>
+      </div>
+
+      <div class="post">
+        <div class="post-title">Базальтові стовпи</div>
+        <div class="date">Опубліковано 05.11.2026</div>
+        <div>Геологічна пам'ятка поблизу села Базальтове: шестигранні стовпи вулканічного
+          походження віком понад 500 мільйонів років.</div>
+        <div class="btn" onclick="location='https://uk.wikipedia.org/wiki/Базальтові_стовпи'">Детальніше</div>
+      </div>
+
+      <div class="big-title">Часті запитання</div>
+      <div class="faq-q" onclick="this.nextElementSibling.style.display='block'">Чи потрібен провідник?</div>
+      <div class="faq-a">Ні, маршрути позначені, але для форту рекомендовано екскурсію.</div>
+      <div class="faq-q" onclick="this.nextElementSibling.style.display='block'">Чи можна пройти маршрут із дітьми?</div>
+      <div class="faq-a">Так, маршрут Дубно — Тараканів підходить для дітей від 7 років.</div>
+      <div class="faq-q" onclick="this.nextElementSibling.style.display='block'">Коли найкраще їхати?</div>
+      <div class="faq-a">З травня по жовтень, коли відкриті всі об'єкти.</div>
+    </div>
+
+    <div class="side">
+      <div class="sub-title">Новини</div>
+      <div>Оновлено розклад екскурсій у Тараканівському форті — 20.11.2026.</div>
+      <div class="sub-title">Підписка</div>
+      <div class="btn" onclick="alert('Підписку оформлено')">Підписатися</div>
+    </div>
+  </div>
+
+  <div class="bottom">
+    <div class="bottom-menu">
+      <span onclick="location='../'">Головна</span>
+      <span onclick="location='../lab-03/'">Типографіка</span>
+    </div>
+    <div>Автор: К. Р. Гарлінський, harlinskyi-k.github.io</div>
+    <div>© 2026</div>
+  </div>
+</body>
+</html>
